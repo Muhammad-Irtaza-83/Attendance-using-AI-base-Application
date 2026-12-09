@@ -4,6 +4,7 @@ from src.screen.home_screen import home_screen
 from src.screen.teacher_screen import teacher_screen
 from src.screen.student_screen import student_screen
 from src.components.dialog_auto_enroll import auto_enroll_dialog
+from src.ui.base_layout import style_background_home, style_base_layout
 
 
 
@@ -24,6 +25,8 @@ def main():
 
         case None:
                 home_screen()
+                style_background_home()
+                style_base_layout()
 
 
     join_code = st.query_params.get('join-code')
